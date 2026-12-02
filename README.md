@@ -4,7 +4,7 @@ An independently maintained, offline cryptocurrency artifact scanner for
 Volatility 3.
 Inspired by CryptoScan, it validates address candidates, records process IDs and
 virtual addresses, and reports how much memory was scanned.
-No MCP, Workbench, AI service, wallet application, or blockchain API is required. However, this can be operated with NoCoolUserName's [Volatility-MCP server.](https://github.com/NoCoolUserName/volatility-mcp)
+No MCP, Workbench, AI service, wallet application, or blockchain API is required. However, this can be operated with NoCoolUserName's [Volatility-MCP server](https://github.com/NoCoolUserName/volatility-mcp), and is bundled with [Volatility-Workbench.](https://github.com/NoCoolUserName/volatility-workbench)
 
 ## Supported scope
 
