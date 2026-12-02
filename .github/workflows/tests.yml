@@ -6,7 +6,12 @@ on:
 permissions:
   contents: read
 jobs:
+  readme-scope:
+    uses: NoCoolUserName/code-quality/.github/workflows/readme-scope.yml@724232fb9c945728e5d0c2ce971805be693abd1b
+
   test:
+    if: ${{ always() && !cancelled() && (needs.readme-scope.result != 'success' || needs.readme-scope.outputs.full != 'false') }}
+    needs: readme-scope
     runs-on: ${{ matrix.os }}
     timeout-minutes: 10
     strategy:
